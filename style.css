@@ -68,6 +68,7 @@ h4{margin:12px 0 0;font-size:22px;font-weight:600;letter-spacing:-.02em}
 .obtenir .store{flex:1 1 150px;width:auto;max-width:290px;margin-top:0;padding-left:14px;padding-right:10px;gap:10px}
 .obtenir .store svg{flex:none;width:30px}.obtenir .store small{white-space:nowrap}
 .testeurs{margin-top:16px;max-width:46ch;color:var(--soft)}
+.testeurs ol{margin:12px 0 0;padding-left:22px}.testeurs li{margin-top:8px}.testeurs li::marker{color:var(--cyan);font-weight:600}.testeurs b{color:var(--ink);font-weight:600}
 .store.essai{padding-top:16px;padding-bottom:16px;cursor:pointer;border:2px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,var(--logo) border-box;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 .store.essai svg{stroke:var(--cyan)}.store.essai span{color:var(--ink)}.store.essai small{color:var(--soft)}
 .store.essai:hover{transform:translateY(-2px);box-shadow:0 8px 30px #2f8fff55}.store.essai:active{transform:none}
