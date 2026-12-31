@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sovalyr</title>
+<meta name="description" content="Sovalyr, le studio de jeux de Nils. Premier jeu : Pas Vu, Pas Pris, un cache-cache de robots en 1 contre 1, gratuit, pour iPhone et iPad. En préparation : Prototype_03.">
+<meta name="theme-color" content="#070a12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sovalyr">
+<meta property="og:title" content="Sovalyr">
+<meta property="og:description" content="Pas Vu, Pas Pris : un cache-cache de robots en 1 contre 1, pour iPhone et iPad.">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#jeu">Aller au contenu</a>
+
+<header>
+  <a class="brand" href="#haut" aria-label="Sovalyr, haut de page"><img src="img/logo-petit.png" alt="" width="56" height="56"><span>Sovalyr</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <div class="menu" id="menu">
+    <nav class="tabs" aria-label="Les jeux">
+      <div class="tab">
+        <button type="button" id="onglet-1" aria-expanded="false" aria-controls="panneau-1"><span>Pas Vu, Pas Pris<small>En cours de test</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="fold" id="panneau-1" role="region" aria-labelledby="onglet-1"><div><a href="#jeu">Présentation</a><a href="#robots">Les robots</a><a href="#manches">Les manches</a><a href="#outils">Les outils</a><a href="#ecrans">Les écrans</a></div></div>
+      </div>
+      <div class="tab">
+        <button type="button" id="onglet-2" aria-expanded="false" aria-controls="panneau-2"><span>Prototype_03<small>En préparation, nom temporaire</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="fold" id="panneau-2" role="region" aria-labelledby="onglet-2"><div><a href="#prototype-03">Présentation</a><a href="#images">Les images</a><a href="#modes">Les modes de jeu</a><a href="#commandes">Les commandes</a></div></div>
+      </div>
+    </nav>
+    <a class="news-menu" href="#actualites">Actualités</a>
+  </div>
+</header>
+<div class="top"><a class="news" href="#actualites">Actualités</a><a class="solo" href="#suivre">Suivre</a></div>
+<div class="veil" hidden></div>
+
+<main id="haut">
+  <section class="hero">
+    <img class="mark" src="img/logo.png" alt="Logo Sovalyr" width="900" height="900">
+    <h1>Sovalyr</h1>
+    <p class="lead">Studio de jeux indépendant, créé par Nils.</p>
+  </section>
+
+  <section class="game" id="jeu">
+    <div class="intro">
+      <h2>Pas Vu, Pas Pris</h2>
+      <div>
+        <p class="lead">Un cache-cache de robots en 1 contre 1, pour iPhone et iPad. L’un dérobe des outils, l’autre dirige les gardiens.</p>
+        <div class="store" role="img" aria-label="Télécharger sur l’App Store : pas encore disponible">
+          <svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4.500 5 5 5-5M5 20h14"/></svg><span><small>Télécharger sur</small>l’App Store</span><b>Pas encore disponible</b>
+        </div>
+      </div>
+    </div>
+    <video class="wide" src="video/jeu.mp4" poster="video/jeu.jpg" muted loop playsinline preload="metadata" aria-label="Le Roboboule emporte un marteau magnétique"></video>
+    <dl class="facts">
+      <div><dt>Joueurs</dt><dd>Seul contre l’ordinateur, en ligne ou sur le même Wi‑Fi</dd></div>
+      <div><dt>Prix</dt><dd>Gratuit</dd></div>
+      <div><dt>État</dt><dd>En cours de test, date de sortie à venir</dd></div>
+    </dl>
+  </section>
+
+  <section id="robots">
+    <h2>Deux rôles, deux façons de jouer</h2>
+    <div class="roles">
+      <article class="cyan">
+        <div class="stage"><video id="v-robo" src="video/teleportation.mp4" poster="video/teleportation.jpg" muted loop playsinline preload="metadata"></video></div>
+        <h3>Le Roboboule</h3>
+        <p>Petit et rapide, il traverse le labyrinthe pour ramener les outils à son camp. Au troisième coup reçu, la manche est finie.</p>
+        <div class="picks" data-for="v-robo">
+        <button type="button" aria-pressed="true" data-clip="teleportation" data-text="Il disparaît et réapparaît six mètres plus loin. S’il porte un outil, l’outil reste sur place.">Téléportation</button>
+        <button type="button" aria-pressed="false" data-clip="diversion" data-text="Il tire un projectile bruyant. Les Roulyies les plus proches vont voir ce qui se passe.">Diversion</button>
+        <button type="button" aria-pressed="false" data-clip="furtif" data-text="Dans une zone furtive, les Roulyies ne le voient plus.">Zone furtive</button>
+      </div>
+        <p class="say" aria-live="polite">Il disparaît et réapparaît six mètres plus loin. S’il porte un outil, l’outil reste sur place.</p>
+      </article>
+      <article class="pink">
+        <div class="stage"><video id="v-roul" src="video/cherche.mp4" poster="video/cherche.jpg" muted loop playsinline preload="metadata"></video></div>
+        <h3>Les Roulyies</h3>
+        <p>Trois gardiens dirigés depuis une carte, en traçant leurs trajets au doigt. Un radar et trois drones les aident à trouver leur cible.</p>
+        <div class="picks" data-for="v-roul">
+        <button type="button" aria-pressed="true" data-clip="cherche" data-text="Quand il perd sa cible, un Roulyie fouille autour du dernier endroit où il l’a vue.">Recherche</button>
+        <button type="button" aria-pressed="false" data-clip="poursuite" data-text="Dès qu’il repère le Roboboule, il sursaute, puis fonce : en poursuite, il est plus rapide que lui.">Poursuite</button>
+        <button type="button" aria-pressed="false" data-clip="coup" data-text="S’il est assez près, il frappe d’un grand coup de clé.">Frappe</button>
+        <button type="button" aria-pressed="false" data-clip="goudron" data-text="Un missile laisse une flaque de goudron : le Roboboule glisse dedans.">Goudron</button>
+      </div>
+        <p class="say" aria-live="polite">Quand il perd sa cible, un Roulyie fouille autour du dernier endroit où il l’a vue.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="manches">
+    <h2>Quatre manches, rôles inversés</h2>
+    <p class="lead">Trois minutes par manche. Celui qui a le plus de points dans son camp à la fin gagne.</p>
+    <div class="rounds" role="img" aria-label="Exemple : tu joues le Roboboule aux manches 1 et 3, les Roulyies aux manches 2 et 4. Ton adversaire joue l’inverse.">
+      <div><b>Manche 1</b><i class="c"></i><span>Toi : Roboboule</span></div>
+      <div><b>Manche 2</b><i class="p"></i><span>Toi : Roulyies</span></div>
+      <div><b>Manche 3</b><i class="c"></i><span>Toi : Roboboule</span></div>
+      <div><b>Manche 4</b><i class="p"></i><span>Toi : Roulyies</span></div>
+    </div>
+  </section>
+
+  <section id="outils">
+    <h2>Douze outils à dérober</h2>
+    <p class="lead">Dix petits et deux gros, placés au hasard à chaque partie. Plus l’outil est lourd, plus le Roboboule ralentit.</p>
+    <div class="grid">
+      <figure><video src="video/cle.mp4" poster="video/cle.jpg" muted loop playsinline preload="none"></video><figcaption>Clé<span>1 point</span></figcaption></figure>
+      <figure><video src="video/tourne-boulon.mp4" poster="video/tourne-boulon.jpg" muted loop playsinline preload="none"></video><figcaption>Tourne-boulon<span>1 point</span></figcaption></figure>
+      <figure><video src="video/gant.mp4" poster="video/gant.jpg" muted loop playsinline preload="none"></video><figcaption>Gant de soudure<span>3 points</span></figcaption></figure>
+      <figure><video src="video/marteau.mp4" poster="video/marteau.jpg" muted loop playsinline preload="none"></video><figcaption>Marteau magnétique<span>3 points</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="screens" id="ecrans">
+    <div>
+      <h2>Pensé pour l’écran vertical</h2>
+      <p class="lead">Tout se joue au doigt, sur iPhone et iPad.</p>
+    </div>
+    <div class="phones">
+      <img src="img/menu.jpg" alt="Menu principal du jeu" loading="lazy" width="508" height="1100">
+      <img src="img/personnalisation.jpg" alt="Écran de personnalisation des robots" loading="lazy" width="508" height="1100">
+      <img src="img/victoire.jpg" alt="Écran de victoire en fin de partie" loading="lazy" width="508" height="1100">
+    </div>
+  </section>
+
+  <section class="game proto" id="prototype-03">
+    <div class="intro">
+      <h2>Prototype_03</h2>
+      <p class="lead">Un jeu de tir en équipe à la première personne (FPS), pour iPhone et iPad. Chaque personnage a ses propres armes et compétences.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Joueurs</dt><dd>À plusieurs, avec des bots pour compléter les équipes</dd></div>
+      <div><dt>Nom</dt><dd>Temporaire</dd></div>
+      <div><dt>État</dt><dd>En préparation, tout peut encore changer</dd></div>
+    </dl>
+    <h3 id="images">Premières images</h3>
+    <p class="lead">Décors et personnages sont provisoires. Pour l’instant, le travail porte sur les mécaniques de jeu.</p>
+    <div class="shots">
+      <figure><img src="img/proto-bouclier.jpg" alt="Un personnage avance avec une épée et un bouclier d’énergie" width="720" height="540" loading="lazy"><figcaption>Épée et bouclier</figcaption></figure>
+      <figure><img src="img/proto-combat.jpg" alt="Vue à la première personne : deux personnages se visent, l’arme du joueur au premier plan" width="720" height="540" loading="lazy"><figcaption>Face à face</figcaption></figure>
+      <figure><img src="img/proto-arme.jpg" alt="Vue à la première personne : une arme à viseur devant un décor provisoire" width="720" height="540" loading="lazy"><figcaption>Arme à viseur</figcaption></figure>
+    </div>
+    <h3 id="modes">Les modes de jeu</h3>
+    <div class="modes">
+      <article>
+        <svg viewBox="0 0 480 220" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#00e5ff"/><stop offset=".5" stop-color="#6a5cf0"/><stop offset="1" stop-color="#ff1fd6"/></linearGradient></defs>
+          <path d="M50 160h90c50 0 40-90 95-90h60c50 0 45 80 95 80h40" fill="none" stroke="#1f2738" stroke-width="10" stroke-linecap="round"/>
+          <path d="M50 160h90c50 0 40-90 95-90h20" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+          <rect x="236" y="48" width="58" height="44" rx="12" fill="#f4f6fb"/>
+          <g fill="#00e5ff"><circle cx="214" cy="40" r="8"/><circle cx="222" cy="112" r="8"/></g><g fill="#ff3fdc"><circle cx="352" cy="66" r="8"/><circle cx="368" cy="176" r="8"/><circle cx="404" cy="108" r="8"/></g></svg>
+        <h4>Escorte</h4>
+        <p>Une équipe fait avancer un chariot jusqu’à son arrivée. L’autre l’en empêche.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 480 220" aria-hidden="true"><path d="M160 30h160l70 80-70 80H160l-70-80z" fill="none" stroke="#1f2738" stroke-width="10" stroke-linejoin="round"/>
+          <g fill="#1f2738"><rect x="222" y="60" width="36" height="24" rx="6"/><rect x="222" y="136" width="36" height="24" rx="6"/></g>
+          <g fill="#00e5ff"><circle cx="150" cy="92" r="8"/><circle cx="172" cy="140" r="8"/><circle cx="196" cy="104" r="8"/></g><g fill="#ff3fdc"><circle cx="330" cy="128" r="8"/><circle cx="308" cy="80" r="8"/><circle cx="284" cy="116" r="8"/></g></svg>
+        <h4>Arène</h4>
+        <p>Un affrontement direct, centré sur le combat.</p>
+      </article>
+    </div>
+    <div class="intro controls" id="commandes">
+      <h3>Des commandes à ta main</h3>
+      <p class="lead">Tout se joue au doigt. Chaque bouton peut être déplacé, agrandi ou rendu plus discret, et tes réglages sont gardés.</p>
+    </div>
+  </section>
+
+  <section id="actualites">
+    <h2>Actualités</h2>
+    <div class="majs">
+      <!-- actualites : la plus récente juste en dessous -->
+      <div class="maj" data-maj="Pas Vu, Pas Pris 0.95">
+        <p class="quand"><time datetime="2026-12-31">31 décembre 2026</time>Pas Vu, Pas Pris</p>
+        <div><h3>Version 0.95</h3><ul><li>Le jeu a maintenant du son : musiques, alarme, coups sur le Roboboule et compte à rebours de fin de round</li><li>Roboboule : tu entends les Roulyies et les drones approcher, et la musique baisse quand tu es dans une zone furtive</li><li>Roulyies : une note différente pour chacun, et un son pour le radar, les drones et le goudron</li><li>Un bouton « Réglages » dans le menu principal, pour la qualité graphique et le son</li><li>Les chemins des Roulyies se voient seulement sur la carte, la caméra du haut est plus claire</li></ul></div>
+      </div>
+      <div class="maj" data-maj="Pas Vu, Pas Pris 0.86">
+        <p class="quand"><time datetime="2026-12-30">30 décembre 2026</time>Pas Vu, Pas Pris</p>
+        <div><h3>Version 0.86</h3><ul><li>L’aide « Comment jouer » : 5 pages pour comprendre le jeu</li><li>4 nouveaux outils à dérober : tourne-boulon, clé, gant de soudure et marteau magnétique</li><li>L’affichage est adapté à l’iPad</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="follow" id="suivre">
+    <h2>Suivre Sovalyr</h2>
+    <div class="links">
+      <a href="https://discord.gg/NDGqAzhDJ7" rel="noopener">Discord<span>Rejoindre le serveur</span></a>
+      <a href="https://www.youtube.com/@sovalyr" rel="noopener">YouTube<span>@sovalyr</span></a>
+      <a href="https://www.tiktok.com/@sovalyr" rel="noopener">TikTok<span>@sovalyr</span></a>
+      <a href="https://www.instagram.com/sovalyr.studio/" rel="noopener">Instagram<span>@sovalyr.studio</span></a>
+    </div>
+  </section>
+</main>
+
+<footer><span>© 2026 Sovalyr</span><a href="#haut">Haut de page</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
