@@ -167,3 +167,6 @@ footer a{padding:10px 0}footer span{padding:10px 0}
 .texte p+p{margin-top:14px}.texte ul{margin:14px 0;padding-left:20px}.texte li{margin-top:10px}.texte li::marker{color:var(--cyan)}
 .texte li b{color:var(--ink);font-weight:600}
 .texte main a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:4px}
+
+footer { flex-wrap: wrap; gap: 12px 24px; }
+footer a, footer span { white-space: nowrap; }
